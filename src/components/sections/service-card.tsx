@@ -21,9 +21,9 @@ export function ServiceCard({ service, priority = false }: { service: ServiceRow
           placeholderLabel={CATEGORY_LABELS[service.category]}
         />
       </Link>
-      <div className="flex flex-1 flex-col gap-4 p-6">
+      <div className="flex flex-1 flex-col gap-4 p-5 sm:p-6">
         <p className="eyebrow text-[0.62rem]">{CATEGORY_LABELS[service.category]}</p>
-        <h3 className="font-display text-[1.65rem] leading-tight text-foreground">
+        <h3 className="font-display text-xl leading-snug text-foreground sm:text-[1.35rem]">
           <Link href={`/services/${service.slug}`} className="transition-colors hover:text-champagne">
             {service.name}
           </Link>
@@ -31,22 +31,22 @@ export function ServiceCard({ service, priority = false }: { service: ServiceRow
         {service.short_description && (
           <p className="line-clamp-3 text-sm leading-relaxed text-muted-foreground">{service.short_description}</p>
         )}
-        <div className="mt-auto flex items-end justify-between gap-4 border-t border-border pt-4">
+        <div className="mt-auto flex flex-wrap items-end justify-between gap-x-4 gap-y-2 border-t border-border pt-4">
           <Price amount={service.price_kgs} />
-          <span className="flex items-center gap-1.5 text-xs text-muted-foreground">
+          <span className="flex shrink-0 items-center gap-1.5 text-xs text-muted-foreground">
             <Clock className="size-3.5 text-gold" /> {formatDuration(service.duration_min)}
           </span>
         </div>
         <div className="grid grid-cols-2 gap-2">
           <Link
             href={`/services/${service.slug}`}
-            className={cn(buttonVariants({ variant: "gold-outline", size: "lg-pill" }), "w-full")}
+            className={cn(buttonVariants({ variant: "gold-outline", size: "lg-pill" }), "w-full px-2 sm:px-3")}
           >
             Подробнее
           </Link>
           <Link
             href={`/booking?service=${service.slug}`}
-            className={cn(buttonVariants({ variant: "gold", size: "lg-pill" }), "w-full")}
+            className={cn(buttonVariants({ variant: "gold", size: "lg-pill" }), "w-full px-2 sm:px-3")}
           >
             Записаться
           </Link>

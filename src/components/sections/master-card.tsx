@@ -26,12 +26,12 @@ export function MasterCard({ master }: { master: MasterWithServices }) {
           placeholderLabel="Фото мастера"
         />
         <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 to-transparent" />
-        <div className="absolute inset-x-0 bottom-0 p-6">
-          <h3 className="font-display text-3xl text-foreground">{master.full_name}</h3>
+        <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
+          <h3 className="font-display text-2xl leading-tight text-foreground">{master.full_name}</h3>
           {master.job_title && <p className="mt-1 text-sm text-champagne">{master.job_title}</p>}
         </div>
       </Link>
-      <div className="flex flex-1 flex-col gap-4 p-6">
+      <div className="flex flex-1 flex-col gap-4 p-5 sm:p-6">
         {experienceLabel(master.experience_years) && (
           <p className="eyebrow text-[0.62rem]">{experienceLabel(master.experience_years)}</p>
         )}

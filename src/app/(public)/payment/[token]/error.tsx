@@ -12,7 +12,7 @@ export default function PaymentError({ reset }: { error: Error & { digest?: stri
       <span className="flex size-14 items-center justify-center rounded-full border border-destructive/40 text-destructive">
         <AlertTriangle className="size-6" />
       </span>
-      <h1 className="font-display text-4xl">Не удалось открыть страницу оплаты</h1>
+      <h1 className="font-display text-2xl leading-tight sm:text-4xl">Не удалось открыть страницу оплаты</h1>
       <p className="max-w-md text-muted-foreground">
         Ваша бронь не потеряна. Попробуйте обновить страницу. Если ошибка повторяется, свяжитесь с администратором.
       </p>

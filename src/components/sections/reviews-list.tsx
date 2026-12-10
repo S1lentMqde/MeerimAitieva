@@ -26,9 +26,9 @@ export function ReviewsList({ reviews, limit }: { reviews: ReviewRow[]; limit?: 
         const avatar = storageUrl(r.avatar_path);
         return (
           <li key={r.id}>
-            <figure className="flex h-full flex-col gap-5 rounded-xl border border-border bg-card p-7">
+            <figure className="flex h-full flex-col gap-5 rounded-xl border border-border bg-card p-5 sm:p-7">
               <Stars rating={r.rating} />
-              <blockquote className="flex-1 font-display text-xl leading-snug text-foreground/90">
+              <blockquote className="flex-1 text-base leading-relaxed text-foreground/90 sm:text-lg">
                 «{r.text}»
               </blockquote>
               <figcaption className="flex items-center gap-3 border-t border-border pt-5">

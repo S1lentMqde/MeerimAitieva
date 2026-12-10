@@ -19,7 +19,7 @@ export default function LoginPage() {
       <div className="w-full max-w-sm space-y-8">
         <div className="space-y-2 text-center">
           <span className="mx-auto flex size-12 items-center justify-center rounded-full border border-gold/50 font-display text-lg text-gold">МА</span>
-          <h1 className="font-display text-3xl">Панель управления</h1>
+          <h1 className="font-display text-2xl sm:text-3xl">Панель управления</h1>
           <p className="text-sm text-muted-foreground">Вход только для администраторов студии</p>
         </div>
         <Suspense>

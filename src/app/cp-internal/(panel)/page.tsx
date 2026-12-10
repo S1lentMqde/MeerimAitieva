@@ -16,7 +16,7 @@ function Stat({ label, value, href, highlight }: { label: string; value: string 
   const body = (
     <div className={`h-full rounded-xl border p-5 transition-colors ${highlight ? "border-gold/40 bg-gold/5" : "border-border bg-card"} ${href ? "hover:border-gold/50" : ""}`}>
       <p className="text-xs tracking-[0.12em] text-muted-foreground uppercase">{label}</p>
-      <p className="mt-3 font-display text-4xl text-foreground tabular-nums">{value}</p>
+      <p className="mt-3 font-display text-2xl break-words text-foreground tabular-nums sm:text-3xl">{value}</p>
     </div>
   );
   return href ? <Link href={href}>{body}</Link> : body;

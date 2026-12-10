@@ -8,9 +8,10 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-body);
-  --font-heading: var(--font-display);
-  --font-display: var(--font-display);
+  /* Единый шрифт Montserrat; класс font-display оставлен для заголовков */
+  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
@@ -81,18 +82,28 @@
   }
   html {
     @apply font-sans;
+    /* Montserrat Bold по умолчанию для лучшей читаемости на тёмном фоне */
+    font-weight: 700;
     scroll-behavior: smooth;
     -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
   }
   body {
     @apply bg-background text-foreground;
     text-rendering: optimizeLegibility;
+    /* Длинные слова и ссылки не выталкивают вёрстку за край экрана телефона */
+    overflow-wrap: break-word;
   }
   h1,
   h2,
   h3 {
-    font-family: var(--font-display);
-    letter-spacing: -0.01em;
+    font-family: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+    /* Переносы по слогам для длинных русских слов (lang="ru") */
+    hyphens: auto;
   }
   ::selection {
     background: rgb(201 164 92 / 0.35);

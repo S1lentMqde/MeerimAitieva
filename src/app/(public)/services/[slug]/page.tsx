@@ -60,7 +60,7 @@ async function ServiceDetails({ params }: Pick<PageProps<"/services/[slug]">, "p
           <div className="flex flex-col gap-8">
             <div className="space-y-4">
               <p className="eyebrow">{CATEGORY_LABELS[service.category]}</p>
-              <h1 className="font-display text-5xl leading-tight sm:text-6xl">{service.name}</h1>
+              <h1 className="font-display text-[1.85rem] leading-tight sm:text-4xl lg:text-5xl">{service.name}</h1>
               {service.short_description && (
                 <p className="text-lg leading-relaxed text-foreground/75">{service.short_description}</p>
               )}
@@ -99,7 +99,7 @@ async function ServiceDetails({ params }: Pick<PageProps<"/services/[slug]">, "p
       {serviceMasters.length > 0 && (
         <section className="border-t border-border bg-graphite/50 py-16 sm:py-24">
           <div className="container-page space-y-10">
-            <h2 className="font-display text-4xl">Мастера, выполняющие процедуру</h2>
+            <h2 className="font-display text-2xl sm:text-4xl">Мастера, выполняющие процедуру</h2>
             <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
               {serviceMasters.map((m) => (
                 <MasterCard key={m.id} master={m} />

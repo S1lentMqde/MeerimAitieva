@@ -71,15 +71,15 @@ export function StepConfirm({
       <div className="max-w-xl overflow-hidden rounded-xl border border-border bg-card">
         <dl className="divide-y divide-border">
           {rows.map(([k, v]) => (
-            <div key={k} className="grid grid-cols-[120px_1fr] gap-4 px-6 py-4 text-sm sm:grid-cols-[150px_1fr]">
-              <dt className="text-muted-foreground">{k}</dt>
-              <dd className="break-words text-foreground">{v}</dd>
+            <div key={k} className="grid gap-1 px-4 py-3.5 text-sm sm:grid-cols-[150px_1fr] sm:gap-4 sm:px-6 sm:py-4">
+              <dt className="text-xs text-muted-foreground sm:text-sm">{k}</dt>
+              <dd className="min-w-0 break-words text-foreground">{v}</dd>
             </div>
           ))}
         </dl>
-        <div className="flex items-center justify-between gap-4 border-t border-gold/30 bg-gold/5 px-6 py-5">
+        <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-t border-gold/30 bg-gold/5 px-4 py-4 sm:px-6 sm:py-5">
           <span className="text-sm tracking-[0.14em] text-muted-foreground uppercase">К оплате</span>
-          <span className="font-display text-3xl text-champagne">
+          <span className="font-display text-2xl whitespace-nowrap text-champagne sm:text-3xl">
             {master.price_kgs !== null ? formatKgs(master.price_kgs) : "—"}
           </span>
         </div>

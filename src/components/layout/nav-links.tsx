@@ -15,11 +15,11 @@ function isActive(pathname: string | null, href: string) {
 
 const styles: Record<Variant, { base: string; active: string }> = {
   desktop: {
-    base: "relative text-[0.78rem] tracking-[0.12em] text-muted-foreground uppercase transition-colors hover:text-foreground after:absolute after:-bottom-1.5 after:left-0 after:h-px after:w-0 after:bg-gold after:transition-all hover:after:w-full",
+    base: "relative text-[0.74rem] tracking-[0.08em] whitespace-nowrap text-muted-foreground uppercase transition-colors hover:text-foreground after:absolute after:-bottom-1.5 after:left-0 after:h-px after:w-0 after:bg-gold after:transition-all hover:after:w-full",
     active: "text-foreground after:w-full",
   },
   mobile: {
-    base: "border-b border-border py-4 font-display text-2xl text-foreground/85 transition-colors hover:text-gold",
+    base: "border-b border-border py-4 font-display text-lg text-foreground/85 transition-colors hover:text-gold",
     active: "text-gold",
   },
 };

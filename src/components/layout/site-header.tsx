@@ -27,10 +27,10 @@ export function SiteHeader() {
         scrolled ? "border-b border-border bg-background/85 backdrop-blur-md" : "border-b border-transparent",
       )}
     >
-      <div className="container-page flex h-16 items-center justify-between gap-6 lg:h-20">
-        <Logo />
+      <div className="container-page flex h-16 items-center justify-between gap-3 sm:gap-6 lg:h-20">
+        <Logo className="min-w-0" />
 
-        <nav aria-label="Основная навигация" className="hidden items-center gap-7 xl:flex">
+        <nav aria-label="Основная навигация" className="hidden items-center gap-6 xl:flex">
           <NavLinks variant="desktop" />
         </nav>
 
@@ -40,7 +40,7 @@ export function SiteHeader() {
           </Link>
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger
-              className={cn(buttonVariants({ variant: "ghost", size: "icon-lg" }), "xl:hidden")}
+              className={cn(buttonVariants({ variant: "ghost", size: "icon-lg" }), "size-11 xl:hidden")}
               aria-label="Открыть меню"
             >
               <Menu className="size-5" />

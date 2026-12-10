@@ -36,7 +36,7 @@ export default async function EducationPage() {
         <div className="container-page pt-36 pb-16 sm:pb-24">
           <div className="fade-up max-w-3xl space-y-6">
             <div className="flex items-center gap-4"><span className="gold-rule" /><p className="eyebrow">Академия</p></div>
-            <h1 className="font-display text-5xl leading-[0.95] sm:text-7xl">{settings.education_hero_title || "Обучение перманентному макияжу"}</h1>
+            <h1 className="font-display text-[2rem] leading-[1.08] sm:text-5xl lg:text-6xl">{settings.education_hero_title || "Обучение перманентному макияжу"}</h1>
             <p className="max-w-xl text-lg text-foreground/75">
               {settings.education_hero_subtitle || "Практические курсы для начинающих и действующих мастеров."}
             </p>

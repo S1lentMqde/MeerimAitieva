@@ -56,7 +56,7 @@ export function StepService({
                 disabled={!bookable}
                 onClick={() => onSelect(s.slug)}
                 className={cn(
-                  "group flex w-full items-center gap-4 rounded-xl border border-border bg-card p-5 text-left transition-colors",
+                  "group flex w-full items-center gap-3 rounded-xl border border-border bg-card p-4 text-left transition-colors sm:gap-4 sm:p-5",
                   bookable ? "hover:border-gold/50 hover:bg-gold/[0.03]" : "cursor-not-allowed opacity-50",
                 )}
               >
@@ -64,7 +64,7 @@ export function StepService({
                   <span className="block text-[0.62rem] tracking-[0.2em] text-gold uppercase">
                     {CATEGORY_LABELS[s.category]}
                   </span>
-                  <span className="block font-display text-xl leading-tight">{s.name}</span>
+                  <span className="block font-display text-base leading-snug sm:text-lg">{s.name}</span>
                   <span className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted-foreground">
                     {bookable ? (
                       <>

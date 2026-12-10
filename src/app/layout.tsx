@@ -1,18 +1,13 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Manrope } from "next/font/google";
+import { Montserrat } from "next/font/google";
 import { Toaster } from "@/components/ui/sonner";
 import { publicEnv } from "@/lib/env";
 import "./globals.css";
 
-const display = Cormorant_Garamond({
-  variable: "--font-display",
-  subsets: ["latin", "cyrillic"],
-  weight: ["400", "500", "600"],
-  display: "swap",
-});
-
-const body = Manrope({
-  variable: "--font-body",
+// Единый шрифт сайта — Montserrat (вариативный: все насыщенности одним файлом).
+// Базовая насыщенность Bold (700) задаётся в globals.css.
+const montserrat = Montserrat({
+  variable: "--font-montserrat",
   subsets: ["latin", "cyrillic"],
   display: "swap",
 });
@@ -43,7 +38,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="ru" className={`dark ${display.variable} ${body.variable} h-full antialiased`}>
+    <html lang="ru" className={`dark ${montserrat.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col">
         {children}
         <Toaster position="top-center" richColors />

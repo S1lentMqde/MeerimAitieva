@@ -33,8 +33,9 @@ const buttonVariants = cva(
         "icon-sm":
           "size-7 rounded-[min(var(--radius-md),12px)] in-data-[slot=button-group]:rounded-lg",
         "icon-lg": "size-9",
-        xl: "h-12 gap-2 rounded-full px-7 text-[0.72rem] font-semibold tracking-[0.18em] uppercase",
-        "lg-pill": "h-10 gap-2 rounded-full px-5 text-[0.7rem] font-semibold tracking-[0.16em] uppercase",
+        // Montserrat Bold шире засечкового шрифта: разрядка умеренная, высота ≥ 44px для касания
+        xl: "h-12 gap-2 rounded-full px-6 text-[0.75rem] font-bold tracking-[0.12em] uppercase sm:px-7",
+        "lg-pill": "h-11 gap-2 rounded-full px-4 text-[0.7rem] font-bold tracking-[0.08em] uppercase sm:px-5",
       },
     },
     defaultVariants: {

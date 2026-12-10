@@ -47,7 +47,7 @@ export function ContactsSection({ settings, headingAs = "h2" }: { settings: Site
                 <span className="flex size-11 shrink-0 items-center justify-center rounded-full border border-gold/30 text-gold">
                   <row.icon className="size-4" />
                 </span>
-                <div>
+                <div className="min-w-0">
                   <dt className="text-xs tracking-[0.16em] text-muted-foreground uppercase">{row.label}</dt>
                   <dd className="mt-1 whitespace-pre-line text-foreground">
                     {row.href ? (
@@ -72,7 +72,7 @@ export function ContactsSection({ settings, headingAs = "h2" }: { settings: Site
         {(wa || phone) && (
           <a
             href={wa ?? telLink(phone) ?? undefined}
-            className={cn(buttonVariants({ variant: "gold", size: "xl" }))}
+            className={cn(buttonVariants({ variant: "gold", size: "xl" }), "w-full sm:w-auto")}
             {...(wa ? { target: "_blank", rel: "noopener noreferrer" } : {})}
           >
             Связаться с администратором

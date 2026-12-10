@@ -19,13 +19,13 @@ export function Hero({ settings }: { settings: SiteSettings }) {
         <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-transparent to-transparent" />
       </div>
 
-      <div className="container-page pt-36 pb-16 sm:pb-24">
-        <div className="fade-up max-w-3xl space-y-7">
+      <div className="container-page pt-32 pb-12 sm:pt-36 sm:pb-24">
+        <div className="fade-up max-w-3xl space-y-6 sm:space-y-7">
           <div className="flex items-center gap-4">
-            <span className="gold-rule" />
+            <span className="gold-rule shrink-0" />
             <p className="eyebrow">{settings.tagline || "Студия перманентного макияжа"}</p>
           </div>
-          <h1 className="font-display text-[3.2rem] leading-[0.95] text-foreground sm:text-7xl lg:text-[6.5rem]">
+          <h1 className="font-display text-[2.4rem] leading-[1.05] text-foreground sm:text-6xl lg:text-[5.25rem]">
             {settings.hero_title || settings.studio_name}
           </h1>
           <p className="max-w-xl text-base leading-relaxed text-foreground/75 sm:text-lg">

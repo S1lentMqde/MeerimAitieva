@@ -19,12 +19,12 @@ export function SectionHeading({
     <div className={cn("max-w-2xl space-y-4", align === "center" && "mx-auto text-center", className)}>
       {eyebrow && (
         <div className={cn("flex items-center gap-4", align === "center" && "justify-center")}>
-          <span className="gold-rule" />
+          <span className="gold-rule shrink-0" />
           <p className="eyebrow">{eyebrow}</p>
-          {align === "center" && <span className="gold-rule" />}
+          {align === "center" && <span className="gold-rule shrink-0" />}
         </div>
       )}
-      <Tag className="font-display text-4xl leading-[1.05] text-foreground sm:text-5xl">{title}</Tag>
+      <Tag className="font-display text-[1.85rem] leading-[1.12] text-foreground sm:text-4xl lg:text-5xl">{title}</Tag>
       {description && <p className="text-base leading-relaxed text-muted-foreground">{description}</p>}
     </div>
   );

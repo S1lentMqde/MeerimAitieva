@@ -70,7 +70,7 @@ export function StepDetails({
         </div>
         <div className="space-y-2">
           <label className="flex items-start gap-3 text-sm text-muted-foreground">
-            <input type="checkbox" className="mt-0.5 size-4 accent-[#c9a45c]" {...form.register("consent")} />
+            <input type="checkbox" className="mt-0.5 size-5 shrink-0 accent-[#c9a45c]" {...form.register("consent")} />
             <span>
               Я согласен(на) на обработку персональных данных в соответствии с{" "}
               <Link href="/privacy-policy" target="_blank" className="text-gold underline-offset-4 hover:underline">

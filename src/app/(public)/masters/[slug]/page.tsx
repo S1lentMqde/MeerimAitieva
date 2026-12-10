@@ -49,7 +49,7 @@ async function MasterDetails({ params }: Pick<PageProps<"/masters/[slug]">, "par
         <div className="flex flex-col gap-8">
           <div className="space-y-3">
             {experienceLabel(master.experience_years) && <p className="eyebrow">{experienceLabel(master.experience_years)}</p>}
-            <h1 className="font-display text-5xl sm:text-6xl">{master.full_name}</h1>
+            <h1 className="font-display text-[2rem] leading-tight sm:text-5xl">{master.full_name}</h1>
             {master.job_title && <p className="text-lg text-champagne">{master.job_title}</p>}
           </div>
           {master.bio && <p className="whitespace-pre-line leading-relaxed text-foreground/80">{master.bio}</p>}

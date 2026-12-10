@@ -48,7 +48,7 @@ async function CourseDetails({ params }: Pick<PageProps<"/education/[slug]">, "p
         <div className="space-y-8">
           <div className="space-y-4">
             <p className="eyebrow">Курс</p>
-            <h1 className="font-display text-5xl leading-tight">{course.title}</h1>
+            <h1 className="font-display text-[1.85rem] leading-tight sm:text-4xl lg:text-5xl">{course.title}</h1>
             {course.short_description && <p className="text-lg text-foreground/75">{course.short_description}</p>}
           </div>
           <dl className="grid gap-4 rounded-xl border border-border bg-card p-6 sm:grid-cols-2">
@@ -63,7 +63,7 @@ async function CourseDetails({ params }: Pick<PageProps<"/education/[slug]">, "p
 
       {course.program.length > 0 && (
         <section className="mt-16 space-y-6">
-          <h2 className="font-display text-4xl">Программа обучения</h2>
+          <h2 className="font-display text-2xl sm:text-4xl">Программа обучения</h2>
           <ol className="grid gap-3 md:grid-cols-2">
             {course.program.map((item, i) => (
               <li key={`${i}-${item}`} className="flex gap-4 rounded-xl border border-border bg-card p-5">
@@ -76,7 +76,7 @@ async function CourseDetails({ params }: Pick<PageProps<"/education/[slug]">, "p
       )}
 
       <section id="apply" className="mt-16 scroll-mt-24 rounded-xl border border-border bg-card p-6 sm:p-10">
-        <h2 className="mb-8 font-display text-4xl">Записаться на курс</h2>
+        <h2 className="mb-6 font-display text-2xl sm:mb-8 sm:text-4xl">Записаться на курс</h2>
         <ApplicationForm courses={courses.map((c) => ({ id: c.id, title: c.title }))} defaultCourseId={course.id} />
       </section>
     </article>

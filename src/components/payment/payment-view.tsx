@@ -77,7 +77,7 @@ export function PaymentView({
         <div className="order-2 space-y-6 lg:order-1">
           <div className="space-y-2">
             <p className="eyebrow">Оплата записи</p>
-            <h1 className="font-display text-4xl sm:text-5xl">{booking.service_name}</h1>
+            <h1 className="font-display text-2xl leading-tight sm:text-4xl">{booking.service_name}</h1>
           </div>
 
           <dl className="divide-y divide-border rounded-xl border border-border bg-card text-sm">
@@ -89,14 +89,14 @@ export function PaymentView({
                 ["Клиент", booking.client_name],
               ] as const
             ).map(([k, v]) => (
-              <div key={k} className="grid grid-cols-[110px_1fr] gap-4 px-5 py-3.5">
+              <div key={k} className="grid grid-cols-[88px_1fr] gap-3 px-4 py-3.5 sm:grid-cols-[110px_1fr] sm:gap-4 sm:px-5">
                 <dt className="text-muted-foreground">{k}</dt>
-                <dd>{v}</dd>
+                <dd className="min-w-0 break-words">{v}</dd>
               </div>
             ))}
-            <div className="flex items-center justify-between px-5 py-4">
+            <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 px-4 py-4 sm:px-5">
               <dt className="text-muted-foreground">Сумма к оплате</dt>
-              <dd className="font-display text-3xl text-champagne">{formatKgs(amount)}</dd>
+              <dd className="font-display text-2xl whitespace-nowrap text-champagne sm:text-3xl">{formatKgs(amount)}</dd>
             </div>
           </dl>
 
@@ -122,14 +122,14 @@ export function PaymentView({
           </div>
 
           {(phone || wa) && (
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap">
               {wa && (
-                <a href={wa} target="_blank" rel="noopener noreferrer" className={cn(buttonVariants({ variant: "outline", size: "lg" }))}>
+                <a href={wa} target="_blank" rel="noopener noreferrer" className={cn(buttonVariants({ variant: "outline", size: "lg" }), "h-11 px-4")}>
                   <MessageCircle /> Написать администратору
                 </a>
               )}
               {phone && (
-                <a href={telLink(phone) ?? undefined} className={cn(buttonVariants({ variant: "outline", size: "lg" }))}>
+                <a href={telLink(phone) ?? undefined} className={cn(buttonVariants({ variant: "outline", size: "lg" }), "h-11 px-4")}>
                   <Phone /> {formatKgPhone(phone)}
                 </a>
               )}
@@ -138,10 +138,10 @@ export function PaymentView({
         </div>
 
         <div className="order-1 lg:order-2 lg:sticky lg:top-28">
-          <div className="rounded-2xl border border-gold/25 bg-[radial-gradient(circle_at_top,#1b1812,#0e0e0e_70%)] p-6 sm:p-8">
+          <div className="rounded-2xl border border-gold/25 bg-[radial-gradient(circle_at_top,#1b1812,#0e0e0e_70%)] p-4 sm:p-8">
             <div
               className={cn(
-                "mb-6 flex items-center justify-center gap-2 rounded-full border px-4 py-2 text-sm",
+                "mb-6 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 rounded-full border px-4 py-2 text-center text-sm",
                 expired ? "border-destructive/40 text-destructive" : "border-gold/30 text-champagne",
               )}
               aria-live="polite"
@@ -163,7 +163,7 @@ export function PaymentView({
               </div>
             )}
 
-            <p className="mt-6 text-center font-display text-4xl text-champagne">{formatKgs(amount)}</p>
+            <p className="mt-6 text-center font-display text-3xl text-champagne sm:text-4xl">{formatKgs(amount)}</p>
             <p className="mt-1 text-center text-xs text-muted-foreground">100% стоимости процедуры</p>
 
             {expired ? (

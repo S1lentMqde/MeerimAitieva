@@ -82,7 +82,7 @@ async function BookingStatus({ params }: Pick<PageProps<"/booking/[token]">, "pa
         >
           <view.icon className="size-7" />
         </span>
-        <h1 className="mt-6 font-display text-4xl sm:text-5xl">{view.title}</h1>
+        <h1 className="mt-6 font-display text-[1.85rem] leading-tight sm:text-4xl lg:text-5xl">{view.title}</h1>
         <p className="mt-4 text-muted-foreground">{view.text}</p>
       </div>
 

@@ -29,13 +29,13 @@ export function StepMaster({
               <button
                 type="button"
                 onClick={() => onSelect(m.slug)}
-                className="group flex w-full items-center gap-4 rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-gold/50"
+                className="group flex w-full items-center gap-3 rounded-xl border border-border bg-card p-3 text-left transition-colors hover:border-gold/50 sm:gap-4 sm:p-4"
               >
-                <span className="relative size-20 shrink-0 overflow-hidden rounded-lg border border-border">
+                <span className="relative size-16 shrink-0 overflow-hidden rounded-lg border border-border sm:size-20">
                   <MediaImage path={m.photo_path} alt={m.full_name} sizes="80px" />
                 </span>
                 <span className="min-w-0 flex-1 space-y-1">
-                  <span className="block font-display text-xl">{m.full_name}</span>
+                  <span className="block font-display text-base leading-snug sm:text-lg">{m.full_name}</span>
                   {m.job_title && <span className="block text-sm text-muted-foreground">{m.job_title}</span>}
                   <span className="flex flex-wrap gap-x-4 text-sm">
                     {m.price_kgs !== null && <span className="text-champagne">{formatKgs(m.price_kgs)}</span>}
